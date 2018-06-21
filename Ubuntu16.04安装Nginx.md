@@ -1,8 +1,12 @@
 #  apt-get，是一条linux命令，适用于deb包管理式的操作系统，主要用于自动从互联网的软件仓库中搜索、安装、升级、卸载软件或操作系统。
 
+apt-get [选项] install（安装软件包）或者remove（卸载软件包）pkg1 [pkg2 ...]
+apt-get [选项] source pkg1 [pkg2 ...]
+apt-get 是一个下载安装软件包的简单命令行接口。 最常用的命令是 update(更新) 和install(安装)。
+
 ## 第一步：安装gcc g++的依赖库
 
-### #apt-get install build-essential  (安装g++软件包)
+### #apt-get install build-essential  (安装g++软件包，build-essential为软件库名称)
 
 我们在ubuntu上编译程序
 
@@ -14,7 +18,9 @@ libalgorithm-diff-xs-perl libalgorithm-merge-perl
 
 libdpkg-perl libstdc++6-4.6-dev libtimedate-perl
 
-### #apt-get install libtool
+### #apt-get install libtool（安装gcc）
+
+
 
 ## 第二步：安装pcre依赖库
 
